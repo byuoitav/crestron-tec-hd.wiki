@@ -46,3 +46,10 @@ Continuing takes you to the "Touchpanel Configuration" page.
 Touchpanel 1 is always selected as a "TSW-750". (We have successfully used a: TSW-750, TSW-760, FT-TS600).
 
 Touchpanel 2 can be configured as a "TSW-750" or "None". When "None" is selected logic is engaged that prevents unwanted behavior that occurred when a second touch panel did not exist. When the second touch panel is selected logic is engaged that detects when either touch panel goes off line.
+
+Continuing takes you to the "PA Input Configuration" page.
+
+### PA Input Configuration
+For the six inputs you are given the opportunity to select a preset label or "None". The labels are: Podium Mic, Lectern Mic, Wireless, Wireless 1, Wireless 2, Wireless 3, Wireless 4, Mic 1, Mic 2, Mic 3, Mic 4, Floor Mic, Overhead Mic, Line Input. There are plans to add the ability to input custom labels.
+
+On this page also there are buttons to turn Wireless Mic Monitoring On or Off. When On is selected,
