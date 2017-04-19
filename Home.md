@@ -21,3 +21,15 @@ Multi Input 5 is always configured as: HDMI Jack(HDMI), and A/V Input(Composite)
 DM Input 6 can be configured as: None, TEC PC2, Document Camera(ceiling), Department Device, Table Input, Apple TV, Overflow, Document Camera(desk), or you can add a Custom Text label.
 
 DM Input 7 can be configured as: None, TEC PC2, Document Camera(ceiling), Department Device, Table Input, Apple TV, Overflow, Document Camera(desk), or you can add a Custom Text label.
+
+Continuing takes you to the "Output Configuration" page.
+### Output Configuration
+HDMI Output 1 is always configured for "Crash Cart HDMI" for the service port output of the system. It can have audio either enabled or disabled.
+
+HDMI Output 2 can be configured as: Display 3, or None. When selecting Display 3 you are given the choice of the display models: None, Sony Z65 Laser, NEC E series FPD, Epson G5450, G5750, G6750, Panasonic PT-EZ570, PT-EZ770, PT-DZ770, PT-DZ10K, TH-XXLF6, Sharp PN-E702, PN-E802, AQUOS (CEC).
+
+DM Output 3 is always configured as Display 1. You are given the choice of the display models: None, Sony Z65 Laser, NEC E series FPD, Epson G5450, G5750, G6750, Panasonic PT-EZ570, PT-EZ770, PT-DZ770, PT-DZ10K, TH-XXLF6, Sharp PN-E702, PN-E802, AQUOS (CEC).
+
+DM Output 4 Can be configured as: Display 2, Overflow, Surround Receiver, or None. When selecting Display 2 you are given the choice of the display models: None, Sony Z65 Laser, NEC E series FPD, Epson G5450, G5750, G6750, Panasonic PT-EZ570, PT-EZ770, PT-DZ770, PT-DZ10K, TH-XXLF6, Sharp PN-E702, PN-E802, AQUOS (CEC).
+
+
