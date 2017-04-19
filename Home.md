@@ -37,3 +37,10 @@ DM Output 4 Can be configured as: Display 2, Overflow, Surround Receiver, or Non
 Selecting the display type to be used engages logic to: 
 1. use the appropriate method to communicate (RS-232, IP (Crestron Connected), or CEC over HDMI) with the selected display.
 2. select the correct input on the display.
+Selecting a display also engages logic for display security.
+
+Continuing takes you to the "Touchpanel Configuration" page.
+
+### Touchpanel Configuration
+Touchpanel 1 is always selected as a "TSW-750". (We have successfully used a: TSW-750, TSW-760, FT-TS600).
+Touchpanel 2 can be configured as a "TSW-750" or "None". When "None" is selected logic is engaged that prevents unwanted behavior that occurred when a second touch panel did not exist. When the second touch panel is selected logic is engaged that detects when either touch panel goes off line.
