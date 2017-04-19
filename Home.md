@@ -7,6 +7,7 @@ The DMPS has a built in AV switcher with 7 major inputs 3 of which have sub swit
 The TEC HD system configuration is stored in NVRAM in the DMPS. The configuration is normally accessed from the touch panel. The access was implemented using some buttons that have to be touched in the correct sequence within a set time.
 Upon entering the "Setup Mode" you are given the opportunity to go back to Normal operation mode or to continue, the code file name, compile date and time, and DMPS firmware version are displayed. Continuing, leads to the "Input Configuration" page.
 
+### Input Configuration
 HDMI Input 1 can be configured as: NONE, TEC PC, Department Device, Apple TV, Document Camera(desk), also Audio can be selected a coming in Analog on Audio input 1, or coming in Digital with the Video on HDMI input 1. We have plans to add the ability to have a custom label for this input.
 
 HDMI Input 2 can be configured as: IPTV(HDMI), or Computer 2.
