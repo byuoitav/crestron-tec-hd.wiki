@@ -1,7 +1,8 @@
 Welcome to the crestron-tec-hd wiki!
 # This page discusses the Feature Set and Business Logic programmed into the DMPS-300-C
 
-## Configurability:
+## Configuration:
 The DMPS has a built in AV switcher with 7 major inputs 3 of which have sub switchers feeding them. Inputs 1 & 2 are HDMI inputs. Inputs 3 and 4 are HDMI/VGA inputs. Input 5 sub switches between component/composite video, VGA, and HDMI. Inputs 6 & 7 are HDbaseT and can be used for a variety of purposes. Associated with these inputs is a 5 input analog audio switch. Also in the DMPS is an audio DSP with 6 Mic/Line inputs.
 
 The TEC HD system configuration is stored in NVRAM in the DMPS. The configuration is normally accessed from the touch panel. The access was implemented using some buttons that have to be touched in the correct sequence within a set time.
+Upon entering the "Setup Mode" you are given the opportunity to go back to Normal operation mode or to continue, the code file name, compile date and time, and DMPS firmware version are displayed. Continuing, 
